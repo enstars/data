@@ -44472,13 +44472,35 @@
     "compliant": "TRUE",
     "id": 4246,
     "title": "KAGETSU Chronicle of Revolution",
-    "name": "Keito Hasumi"
+    "name": "Keito Hasumi",
+    "skills": {
+      "center": {
+        "name": "The Illumined Future"
+      },
+      "live": {
+        "name": "Soaring Clouds"
+      },
+      "support": {
+        "name": "A Captain's Pride"
+      }
+    }
   },
   {
     "compliant": "TRUE",
     "id": 4247,
     "title": "KAGETSU Chronicle of Resolve",
     "name": "Kuro Kiryu",
+    "skills": {
+      "center": {
+        "name": "The Illumined Fate"
+      },
+      "live": {
+        "name": "Billowing Clouds"
+      },
+      "support": {
+        "name": "An Unfitting Style"
+      }
+    },
     "quote": {
       "n": "Follow me!",
       "e": "One last swing for the win!"
@@ -44489,6 +44511,17 @@
     "id": 4248,
     "title": "KAGETSU Chronicle of Challenge",
     "name": "Souma Kanzaki",
+    "skills": {
+      "center": {
+        "name": "The Illumined Trials"
+      },
+      "live": {
+        "name": "Blended Clouds"
+      },
+      "support": {
+        "name": "A Heart Left Behind"
+      }
+    },
     "quote": {
       "n": "En garde!",
       "e": "Please look this way!"
@@ -44498,7 +44531,18 @@
     "compliant": "TRUE",
     "id": 4249,
     "title": "KAGETSU Chronicle of Leaps",
-    "name": "Ibuki Taki"
+    "name": "Ibuki Taki",
+    "skills": {
+      "center": {
+        "name": "The Illumined Past"
+      },
+      "live": {
+        "name": "Layered Clouds"
+      },
+      "support": {
+        "name": "Japanese Etiquette"
+      }
+    }
   },
   {
     "compliant": "TRUE",
