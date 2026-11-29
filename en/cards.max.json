@@ -1130,7 +1130,7 @@
     },
     "quote": {
       "n": "March forward!",
-      "e": "I'll surely shine!"
+      "e": "It is what I must know."
     }
   },
   {
@@ -1151,7 +1151,7 @@
     },
     "quote": {
       "n": "March forward!",
-      "e": "I'll surely shine!"
+      "e": "I think I can do even better♪"
     }
   },
   {
@@ -1634,7 +1634,7 @@
     },
     "quote": {
       "n": "The time is now!",
-      "e": "Ready, fire!"
+      "e": "It is my duty and my wish."
     }
   },
   {
@@ -1655,7 +1655,7 @@
     },
     "quote": {
       "n": "The time is now!",
-      "e": "Ready, fire!"
+      "e": "All that I do is for Eden...♪"
     }
   },
   {
@@ -1676,7 +1676,7 @@
     },
     "quote": {
       "n": "The time is now!",
-      "e": "Ready, fire!"
+      "e": "Welcome to the paradise... that can't be escaped♪"
     }
   },
   {
@@ -8186,7 +8186,7 @@
     },
     "quote": {
       "n": "Wait and see what we've got!",
-      "e": "Just leave this to me!"
+      "e": "Leave it to me."
     }
   },
   {
@@ -14969,7 +14969,7 @@
     },
     "quote": {
       "n": "Alright, let's go.",
-      "e": "That's quite exciting, isn't it?"
+      "e": "That's quite passionate, isn't it?"
     }
   },
   {
@@ -17126,7 +17126,7 @@
     },
     "quote": {
       "n": "Alright, let's go.",
-      "e": "That's quite exciting, isn't it?"
+      "e": "That's quite passionate, isn't it?"
     }
   },
   {
@@ -20356,7 +20356,7 @@
     },
     "quote": {
       "n": "Kyahaha☆ This is my stage!",
-      "e": "I'm gonna take all the limelight!"
+      "e": "I'll take all the limelight!"
     }
   },
   {
@@ -28399,7 +28399,7 @@
     },
     "quote": {
       "n": "HaHa~! Sora is ready to go!",
-      "e": "HaHiHuHeHo~☆"
+      "e": "HaHiHuHeHo～☆"
     }
   },
   {
@@ -34068,8 +34068,8 @@
       }
     },
     "quote": {
-      "n": "Let's go!",
-      "e": "Over here!"
+      "n": "My soul's been burning all along!",
+      "e": "Listen! The soul's howling!"
     }
   },
   {
@@ -34278,7 +34278,7 @@
       }
     },
     "quote": {
-      "n": "Let's go!",
+      "n": "Here I go!",
       "e": "Over here!"
     }
   },
@@ -35959,7 +35959,7 @@
     },
     "quote": {
       "n": "Let's go...☆",
-      "e": "Time for the show~!"
+      "e": "Let's go~!"
     }
   },
   {
@@ -37176,7 +37176,7 @@
       }
     },
     "quote": {
-      "n": "I'll look right into the camera!",
+      "n": "I’ll look at the camera.",
       "e": "Eyes on me!"
     }
   },
@@ -37219,7 +37219,7 @@
     },
     "quote": {
       "n": "This is what I got!",
-      "e": "Things are getting interesting."
+      "e": "♪～♪～♪"
     }
   },
   {
@@ -38647,7 +38647,7 @@
     },
     "quote": {
       "n": "HaHa~! Sora is ready to go!",
-      "e": "HaHiHuHeHo~☆"
+      "e": "HaHiHuHeHo～☆"
     }
   },
   {
@@ -38917,6 +38917,10 @@
       "support": {
         "name": "Keep Voltage"
       }
+    },
+    "quote": {
+      "n": "This is getting fun!",
+      "e": "This is getting fun!"
     }
   },
   {
@@ -38934,6 +38938,10 @@
       "support": {
         "name": "Cheer Vocal"
       }
+    },
+    "quote": {
+      "n": "It's showtime~!",
+      "e": "It's showtime~!"
     }
   },
   {
@@ -38951,6 +38959,10 @@
       "support": {
         "name": "Cheer Performance"
       }
+    },
+    "quote": {
+      "n": "It is my turn.",
+      "e": "It is my turn."
     }
   },
   {
@@ -38968,6 +38980,10 @@
       "support": {
         "name": "Cheer Dance"
       }
+    },
+    "quote": {
+      "n": "I'll show you then~",
+      "e": "I'll show you then~"
     }
   },
   {
@@ -38985,6 +39001,10 @@
       "support": {
         "name": "Cheer Vocal"
       }
+    },
+    "quote": {
+      "n": "Take this～☆",
+      "e": "Take this～☆"
     }
   },
   {
@@ -39002,6 +39022,10 @@
       "support": {
         "name": "Brilliant Cheer"
       }
+    },
+    "quote": {
+      "n": "This is getting more fun!",
+      "e": "This is getting more fun!"
     }
   },
   {
@@ -39019,6 +39043,10 @@
       "support": {
         "name": "Cheer Dance"
       }
+    },
+    "quote": {
+      "n": "It's showtime~!",
+      "e": "It's showtime~!"
     }
   },
   {
@@ -39036,6 +39064,10 @@
       "support": {
         "name": "Glitter Cheer"
       }
+    },
+    "quote": {
+      "n": "It is my turn.",
+      "e": "It is my turn."
     }
   },
   {
@@ -39053,6 +39085,10 @@
       "support": {
         "name": "Fall in Stage"
       }
+    },
+    "quote": {
+      "n": "I'll show you then~",
+      "e": "I'll show you then~"
     }
   },
   {
@@ -39070,6 +39106,10 @@
       "support": {
         "name": "Cheer Dance"
       }
+    },
+    "quote": {
+      "n": "Take this～☆",
+      "e": "Take this～☆"
     }
   },
   {
@@ -39444,6 +39484,10 @@
       "support": {
         "name": "Grand Adventure"
       }
+    },
+    "quote": {
+      "n": "Now this is getting fun!",
+      "e": "Now this is getting fun!"
     }
   },
   {
@@ -39461,6 +39505,10 @@
       "support": {
         "name": "Wandering Judge"
       }
+    },
+    "quote": {
+      "n": "It's time for a show~",
+      "e": "It's time for a show~"
     }
   },
   {
@@ -39795,7 +39843,7 @@
       }
     },
     "quote": {
-      "n": "Here we go!",
+      "n": "I'm on it!",
       "e": "Let me cast magic on you♪"
     }
   },
@@ -39858,7 +39906,7 @@
       }
     },
     "quote": {
-      "n": "Here I am!",
+      "n": "Let's go!",
       "e": "Alright, let me see your smile!"
     }
   },
@@ -39879,7 +39927,7 @@
       }
     },
     "quote": {
-      "n": "Let's go!",
+      "n": "Here we go!",
       "e": "Over here!"
     }
   },
@@ -40318,6 +40366,10 @@
       "support": {
         "name": "Field Reflections"
       }
+    },
+    "quote": {
+      "n": "Take this～☆",
+      "e": "Take this～☆"
     }
   },
   {
@@ -40338,7 +40390,7 @@
     },
     "quote": {
       "n": "This is my Ensemble!",
-      "e": "Now, let the music resound!"
+      "e": "Let the music start!"
     }
   },
   {
@@ -40713,6 +40765,10 @@
       "support": {
         "name": "A Place for Rest"
       }
+    },
+    "quote": {
+      "n": "It is my turn.",
+      "e": "It is my turn."
     }
   },
   {
@@ -41045,6 +41101,10 @@
       "support": {
         "name": "Unexpected Setlist"
       }
+    },
+    "quote": {
+      "n": "It's showtime~!",
+      "e": "It's showtime~!"
     }
   },
   {
@@ -41356,6 +41416,10 @@
       "support": {
         "name": "American Style"
       }
+    },
+    "quote": {
+      "n": "It's showtime~!",
+      "e": "It's showtime~!"
     }
   },
   {
@@ -41522,7 +41586,7 @@
       }
     },
     "quote": {
-      "n": "Here I am~♪",
+      "n": "Here I am!",
       "e": "Hehe, I am in my best shape♪"
     }
   },
@@ -41856,6 +41920,10 @@
       "support": {
         "name": "Child's Stamina"
       }
+    },
+    "quote": {
+      "n": "I'll proceed.",
+      "e": "I'll proceed."
     }
   },
   {
@@ -41897,7 +41965,7 @@
     },
     "quote": {
       "n": "Let's go...☆",
-      "e": "Time for the show~!"
+      "e": "Let's go~!"
     }
   },
   {
@@ -42337,7 +42405,7 @@
       }
     },
     "quote": {
-      "n": "Here I am!",
+      "n": "Let's go!",
       "e": "Alright, let me see your smile!"
     }
   },
@@ -42356,6 +42424,10 @@
       "support": {
         "name": "Keep Voltage"
       }
+    },
+    "quote": {
+      "n": "Now this is getting fun!",
+      "e": "Now this is getting fun!"
     }
   },
   {
@@ -42373,6 +42445,10 @@
       "support": {
         "name": "Presentation of Unit"
       }
+    },
+    "quote": {
+      "n": "Now this is getting fun!",
+      "e": "Now this is getting fun!"
     }
   },
   {
@@ -42411,6 +42487,10 @@
       "support": {
         "name": "Cheer Dance"
       }
+    },
+    "quote": {
+      "n": "It is my turn.",
+      "e": "It is my turn."
     }
   },
   {
@@ -42428,6 +42508,10 @@
       "support": {
         "name": "Basics of Unit"
       }
+    },
+    "quote": {
+      "n": "It is my turn.",
+      "e": "It is my turn."
     }
   },
   {
@@ -42445,6 +42529,10 @@
       "support": {
         "name": "Composed Assessment"
       }
+    },
+    "quote": {
+      "n": "It is my turn.",
+      "e": "It is my turn."
     }
   },
   {
@@ -42462,6 +42550,10 @@
       "support": {
         "name": "Fall in Stage"
       }
+    },
+    "quote": {
+      "n": "I'll show you then~",
+      "e": "I'll show you then~"
     }
   },
   {
@@ -42479,6 +42571,10 @@
       "support": {
         "name": "Character of Unit"
       }
+    },
+    "quote": {
+      "n": "I'll show you then~",
+      "e": "I'll show you then~"
     }
   },
   {
@@ -42496,6 +42592,10 @@
       "support": {
         "name": "Sense of Teamwork"
       }
+    },
+    "quote": {
+      "n": "I'll show you then~",
+      "e": "I'll show you then~"
     }
   },
   {
@@ -42513,6 +42613,10 @@
       "support": {
         "name": "Brilliant Cheer"
       }
+    },
+    "quote": {
+      "n": "Take this~☆",
+      "e": "Take this~☆"
     }
   },
   {
@@ -42530,6 +42634,10 @@
       "support": {
         "name": "Voice of Unit"
       }
+    },
+    "quote": {
+      "n": "Take this~☆",
+      "e": "Take this~☆"
     }
   },
   {
@@ -42547,6 +42655,10 @@
       "support": {
         "name": "Soothing Presence"
       }
+    },
+    "quote": {
+      "n": "Take this~☆",
+      "e": "Take this~☆"
     }
   },
   {
@@ -42564,6 +42676,10 @@
       "support": {
         "name": "Wild Hunt"
       }
+    },
+    "quote": {
+      "n": "Look over there! Right there!",
+      "e": "There are more sights ahead that we've yet to discover."
     }
   },
   {
@@ -42623,6 +42739,10 @@
       "support": {
         "name": "Great Taste"
       }
+    },
+    "quote": {
+      "n": "This is not that greasy. It's pretty easy on the stomach.",
+      "e": "You have to make your own path."
     }
   },
   {
@@ -42682,6 +42802,10 @@
       "support": {
         "name": "Extreme Fun"
       }
+    },
+    "quote": {
+      "n": "I can't keep this up anymore...",
+      "e": "I'm so happy right now!"
     }
   },
   {
@@ -43875,6 +43999,10 @@
       "support": {
         "name": "Sparkle Cheer"
       }
+    },
+    "quote": {
+      "n": "This is getting more fun!",
+      "e": "This is getting more fun!"
     }
   },
   {
@@ -43892,6 +44020,10 @@
       "support": {
         "name": "Glitter Cheer"
       }
+    },
+    "quote": {
+      "n": "It's showtime~!",
+      "e": "It's showtime~!"
     }
   },
   {
@@ -43909,6 +44041,10 @@
       "support": {
         "name": "Sparkle Cheer"
       }
+    },
+    "quote": {
+      "n": "It is my turn.",
+      "e": "It is my turn."
     }
   },
   {
@@ -43926,6 +44062,10 @@
       "support": {
         "name": "Glitter Cheer"
       }
+    },
+    "quote": {
+      "n": "I'll show you then~",
+      "e": "I'll show you then~"
     }
   },
   {
@@ -43943,6 +44083,10 @@
       "support": {
         "name": "Sparkle Cheer"
       }
+    },
+    "quote": {
+      "n": "Take this～☆",
+      "e": "Take this～☆"
     }
   },
   {
@@ -43960,6 +44104,10 @@
       "support": {
         "name": "Recommended Look"
       }
+    },
+    "quote": {
+      "n": "This would've been considered lame!",
+      "e": "Haha♪ Brace yourself!"
     }
   },
   {
@@ -44019,6 +44167,10 @@
       "support": {
         "name": "Unfamiliar Foods"
       }
+    },
+    "quote": {
+      "n": "Are you here feeding pigeons?",
+      "e": "Backing down now? Seriously?"
     }
   },
   {
@@ -44095,6 +44247,10 @@
       "support": {
         "name": "Relentless Princess"
       }
+    },
+    "quote": {
+      "n": "Now this is getting fun!",
+      "e": "Now this is getting fun!"
     }
   },
   {
@@ -44112,6 +44268,10 @@
       "support": {
         "name": "Snowy Mountain Gear"
       }
+    },
+    "quote": {
+      "n": "It is my turn.",
+      "e": "It is my turn."
     }
   },
   {
@@ -44129,6 +44289,10 @@
       "support": {
         "name": "Friends at the Table"
       }
+    },
+    "quote": {
+      "n": "Take this~☆",
+      "e": "Take this~☆"
     }
   },
   {
@@ -44146,6 +44310,10 @@
       "support": {
         "name": "The Secret Lamp"
       }
+    },
+    "quote": {
+      "n": "You'll scare the spirit!",
+      "e": "What wish would you make?"
     }
   },
   {
@@ -44205,6 +44373,10 @@
       "support": {
         "name": "A Healing Letter"
       }
+    },
+    "quote": {
+      "n": "I'm glad this weight is off my shoulders now.",
+      "e": "I will make that wish come true."
     }
   },
   {
@@ -44264,6 +44436,10 @@
       "support": {
         "name": "The Right Time to Speak"
       }
+    },
+    "quote": {
+      "n": "Would they be happy and go along with it...",
+      "e": "You can be louder than that!"
     }
   },
   {
@@ -44365,6 +44541,10 @@
       "support": {
         "name": "White Snake's Whereabouts"
       }
+    },
+    "quote": {
+      "n": "... Sorry for scaring you.",
+      "e": "... The world is mine."
     }
   },
   {
@@ -44424,6 +44604,10 @@
       "support": {
         "name": "A Professional's Presence"
       }
+    },
+    "quote": {
+      "n": "I should get a little more serious.",
+      "e": "Hehe, the world is vast♪"
     }
   },
   {
@@ -44483,6 +44667,10 @@
       "support": {
         "name": "A Captain's Pride"
       }
+    },
+    "quote": {
+      "n": "No need for you to get involved.",
+      "e": "Our eyes are set on the future."
     }
   },
   {
@@ -44542,6 +44730,10 @@
       "support": {
         "name": "Japanese Etiquette"
       }
+    },
+    "quote": {
+      "n": "It's showtime~!",
+      "e": "It's showtime~!"
     }
   },
   {
@@ -44856,7 +45048,7 @@
     },
     "quote": {
       "n": "This is my Ensemble!",
-      "e": "Now, let the music resound!"
+      "e": "Let the music start!"
     }
   },
   {
@@ -45066,7 +45258,7 @@
     },
     "quote": {
       "n": "This is my Ensemble!",
-      "e": "Now, let the music resound!"
+      "e": "Let the music start!"
     }
   },
   {
@@ -45191,7 +45383,7 @@
       }
     },
     "quote": {
-      "n": "Here I am!",
+      "n": "Let's go!",
       "e": "Alright, let me see your smile!"
     }
   },
@@ -45360,7 +45552,7 @@
     },
     "quote": {
       "n": "Burn your passion!",
-      "e": "Let's go! BOOM!"
+      "e": "It's my turn! Ha!"
     }
   },
   {
@@ -45401,7 +45593,7 @@
       }
     },
     "quote": {
-      "n": "Let's go!",
+      "n": "Here I go!",
       "e": "Over here!"
     }
   },
