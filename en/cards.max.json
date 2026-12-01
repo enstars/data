@@ -44738,6 +44738,191 @@
   },
   {
     "compliant": "TRUE",
+    "id": 4250,
+    "title": "ES Idol 2",
+    "name": "Keito Hasumi",
+    "skills": {
+      "center": {
+        "name": "Vocal Glitter"
+      },
+      "live": {
+        "name": "Score Up"
+      },
+      "support": {
+        "name": "Glitter Cheer"
+      }
+    },
+    "quote": {
+      "n": "Wait and see what we've got!",
+      "e": "Just leave this to me!"
+    }
+  },
+  {
+    "compliant": "TRUE",
+    "id": 4251,
+    "title": "ES Idol 2",
+    "name": "Kuro Kiryu",
+    "skills": {
+      "center": {
+        "name": "Dance Sparkle"
+      },
+      "live": {
+        "name": "Score Up"
+      },
+      "support": {
+        "name": "Sparkle Cheer"
+      }
+    },
+    "quote": {
+      "n": "Follow me!",
+      "e": "One last swing for the win!"
+    }
+  },
+  {
+    "compliant": "TRUE",
+    "id": 4252,
+    "title": "ES Idol 2",
+    "name": "Souma Kanzaki",
+    "skills": {
+      "center": {
+        "name": "Performance Brilliant"
+      },
+      "live": {
+        "name": "Score Up"
+      },
+      "support": {
+        "name": "Brilliant Cheer"
+      }
+    },
+    "quote": {
+      "n": "En garde!",
+      "e": "Please look this way!"
+    }
+  },
+  {
+    "compliant": "TRUE",
+    "id": 4253,
+    "title": "ES Idol",
+    "name": "Ibuki Taki",
+    "skills": {
+      "center": {
+        "name": "Vocal Flash"
+      },
+      "live": {
+        "name": "Score Up"
+      },
+      "support": {
+        "name": "Flash Cheer"
+      }
+    },
+    "quote": {
+      "n": "It's showtime~!",
+      "e": "It's showtime~!"
+    }
+  },
+  {
+    "compliant": "TRUE",
+    "id": 4254,
+    "title": "Practice",
+    "name": "Ibuki Taki",
+    "skills": {
+      "center": {
+        "name": "Dance Glitter"
+      },
+      "live": {
+        "name": "An Idol's Instincts"
+      },
+      "support": {
+        "name": "A Unit's Code"
+      }
+    },
+    "quote": {
+      "n": "It's showtime~!",
+      "e": "It's showtime~!"
+    }
+  },
+  {
+    "compliant": "TRUE",
+    "id": 4255,
+    "title": "Taking the Stage",
+    "name": "Ibuki Taki",
+    "skills": {
+      "center": {
+        "name": "Clad in Red"
+      },
+      "live": {
+        "name": "Bold Improvisation"
+      },
+      "support": {
+        "name": "A Free Spirit"
+      }
+    },
+    "quote": {
+      "n": "It's showtime~!",
+      "e": "It's showtime~!"
+    }
+  },
+  {
+    "compliant": "TRUE",
+    "id": 4256,
+    "title": "Vibrant Bloom",
+    "name": "Mayoi Ayase",
+    "skills": {
+      "center": {
+        "name": "Admiring Heart"
+      },
+      "live": {
+        "name": "Yellow Rose Bonds"
+      },
+      "support": {
+        "name": "Dazzling Smile"
+      }
+    }
+  },
+  {
+    "compliant": "TRUE",
+    "id": 4257,
+    "title": "Tangled Bloom",
+    "name": "Niki Shiina",
+    "skills": {
+      "center": {
+        "name": "The Admired"
+      },
+      "live": {
+        "name": "Yellow Rose Friendship"
+      },
+      "support": {
+        "name": "Impulsive Magic"
+      }
+    },
+    "quote": {
+      "n": "I step up when it's showtime~!",
+      "e": "Nahaha, feeling pumped?"
+    }
+  },
+  {
+    "compliant": "TRUE",
+    "id": 4258,
+    "title": "Embracing Bloom",
+    "name": "Wataru Hibiki",
+    "skills": {
+      "center": {
+        "name": "Fond Feelings"
+      },
+      "live": {
+        "name": "Yellow Rose Devotion"
+      },
+      "support": {
+        "name": "Game of Luck"
+      }
+    },
+    "quote": {
+      "n": "Let me give you a hand☆",
+      "e": "With all my love!"
+    }
+  },
+  {
+    "compliant": "TRUE",
     "id": 90129,
     "title": "Spring Blooms in Ink",
     "name": "Keito Hasumi",
