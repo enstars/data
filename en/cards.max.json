@@ -44927,6 +44927,76 @@
   },
   {
     "compliant": "TRUE",
+    "id": 4259,
+    "title": "Carefree Bloom",
+    "name": "Hiyori Tomoe",
+    "quote": {
+      "n": "One, two... three!",
+      "e": "You can't help who you're drawn to!"
+    }
+  },
+  {
+    "compliant": "TRUE",
+    "id": 4260,
+    "title": "Charging Bloom",
+    "name": "Yuta Aoi",
+    "quote": {
+      "n": "Let's go...☆",
+      "e": "Time for the show~!"
+    }
+  },
+  {
+    "compliant": "TRUE",
+    "id": 4261,
+    "title": "Tempting Bloom",
+    "name": "Mao Isara",
+    "quote": {
+      "n": "Leave it to me!",
+      "e": "I'm confident in my flexibility♪"
+    }
+  },
+  {
+    "compliant": "TRUE",
+    "id": 4262,
+    "title": "Dreaming Roar",
+    "name": "Mika Kagehira",
+    "quote": {
+      "n": "Isn't the night sky beautiful tonight?",
+      "e": "I'll send this song ringin' to the ends of the cosmos...☆"
+    }
+  },
+  {
+    "compliant": "TRUE",
+    "id": 4263,
+    "title": "Starcatching Roar",
+    "name": "Shu Itsuki",
+    "quote": {
+      "n": "Behold!",
+      "e": "Follow me!"
+    }
+  },
+  {
+    "compliant": "TRUE",
+    "id": 4264,
+    "title": "Guarding Roar",
+    "name": "Nagisa Ran",
+    "quote": {
+      "n": "This is my power.",
+      "e": "Can you keep up with me?"
+    }
+  },
+  {
+    "compliant": "TRUE",
+    "id": 4265,
+    "title": "Helping Roar",
+    "name": "Jun Sazanami",
+    "quote": {
+      "n": "Please keep your eyes on me!",
+      "e": "I'll take it from here!"
+    }
+  },
+  {
+    "compliant": "TRUE",
     "id": 90129,
     "title": "Spring Blooms in Ink",
     "name": "Keito Hasumi",
