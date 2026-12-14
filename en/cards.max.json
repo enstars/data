@@ -44930,6 +44930,17 @@
     "id": 4259,
     "title": "Carefree Bloom",
     "name": "Hiyori Tomoe",
+    "skills": {
+      "center": {
+        "name": "Beloved Smile"
+      },
+      "live": {
+        "name": "Black Rose Obsession"
+      },
+      "support": {
+        "name": "Unexpected Turn"
+      }
+    },
     "quote": {
       "n": "One, two... three!",
       "e": "You can't help who you're drawn to!"
@@ -44940,6 +44951,17 @@
     "id": 4260,
     "title": "Charging Bloom",
     "name": "Yuta Aoi",
+    "skills": {
+      "center": {
+        "name": "Admired Strengths"
+      },
+      "live": {
+        "name": "Black Rose Eternity"
+      },
+      "support": {
+        "name": "Word Cards"
+      }
+    },
     "quote": {
       "n": "Let's go...☆",
       "e": "Time for the show~!"
@@ -44950,6 +44972,17 @@
     "id": 4261,
     "title": "Tempting Bloom",
     "name": "Mao Isara",
+    "skills": {
+      "center": {
+        "name": "Admired Character"
+      },
+      "live": {
+        "name": "Black Rose Rebirth"
+      },
+      "support": {
+        "name": "Suit-Guessing Magic"
+      }
+    },
     "quote": {
       "n": "Leave it to me!",
       "e": "I'm confident in my flexibility♪"
@@ -44960,6 +44993,17 @@
     "id": 4262,
     "title": "Dreaming Roar",
     "name": "Mika Kagehira",
+    "skills": {
+      "center": {
+        "name": "Cosmic Wonders"
+      },
+      "live": {
+        "name": "Evolving Bonds"
+      },
+      "support": {
+        "name": "That Day's Dream"
+      }
+    },
     "quote": {
       "n": "Isn't the night sky beautiful tonight?",
       "e": "I'll send this song ringin' to the ends of the cosmos...☆"
@@ -44970,6 +45014,17 @@
     "id": 4263,
     "title": "Starcatching Roar",
     "name": "Shu Itsuki",
+    "skills": {
+      "center": {
+        "name": "Cosmic Secrets"
+      },
+      "live": {
+        "name": "Evolving Melody"
+      },
+      "support": {
+        "name": "Outlandish Theory"
+      }
+    },
     "quote": {
       "n": "Behold!",
       "e": "Follow me!"
@@ -44980,6 +45035,17 @@
     "id": 4264,
     "title": "Guarding Roar",
     "name": "Nagisa Ran",
+    "skills": {
+      "center": {
+        "name": "Cosmic Laws"
+      },
+      "live": {
+        "name": "Evolving Power"
+      },
+      "support": {
+        "name": "Divine Might"
+      }
+    },
     "quote": {
       "n": "This is my power.",
       "e": "Can you keep up with me?"
@@ -44990,6 +45056,17 @@
     "id": 4265,
     "title": "Helping Roar",
     "name": "Jun Sazanami",
+    "skills": {
+      "center": {
+        "name": "Cosmic Training"
+      },
+      "live": {
+        "name": "Evolving Moment"
+      },
+      "support": {
+        "name": "Cosmic Guidance"
+      }
+    },
     "quote": {
       "n": "Please keep your eyes on me!",
       "e": "I'll take it from here!"
@@ -45098,6 +45175,32 @@
     "quote": {
       "n": "This is my Ensemble!",
       "e": "Now, let the music resound!"
+    }
+  },
+  {
+    "compliant": "TRUE",
+    "id": 4266,
+    "title": "Resolve for You",
+    "name": "Koga Oogami"
+  },
+  {
+    "compliant": "TRUE",
+    "id": 4267,
+    "title": "Words for You",
+    "name": "Hajime Shino",
+    "quote": {
+      "n": "Here I go~!",
+      "e": "I'll do my best for everyone's sake...♪"
+    }
+  },
+  {
+    "compliant": "TRUE",
+    "id": 4268,
+    "title": "Affection for You",
+    "name": "Tatsumi Kazehaya",
+    "quote": {
+      "n": "I'll go through this trial!",
+      "e": "Let me do my best!"
     }
   },
   {
