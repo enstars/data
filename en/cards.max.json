@@ -16530,7 +16530,11 @@
     "compliant": "TRUE",
     "id": 90025,
     "title": "Spark of Inspiration",
-    "name": "Leo Tsukinaga"
+    "name": "Leo Tsukinaga",
+    "quote": {
+      "n": "Wahhh?! The cat just ran off!",
+      "e": "Wahaha☆ They're all mine♪"
+    }
   },
   {
     "compliant": "TRUE",
