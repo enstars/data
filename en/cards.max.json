@@ -45185,13 +45185,35 @@
     "compliant": "TRUE",
     "id": 4266,
     "title": "Resolve for You",
-    "name": "Koga Oogami"
+    "name": "Koga Oogami",
+    "skills": {
+      "center": {
+        "name": "Gaze to you"
+      },
+      "live": {
+        "name": "Pursuit of the Ideal"
+      },
+      "support": {
+        "name": "Why You Vote"
+      }
+    }
   },
   {
     "compliant": "TRUE",
     "id": 4267,
     "title": "Words for You",
     "name": "Hajime Shino",
+    "skills": {
+      "center": {
+        "name": "Shock to you"
+      },
+      "live": {
+        "name": "The Ideal Form"
+      },
+      "support": {
+        "name": "Heartthrob Qualities"
+      }
+    },
     "quote": {
       "n": "Here I go~!",
       "e": "I'll do my best for everyone's sake...♪"
@@ -45202,9 +45224,92 @@
     "id": 4268,
     "title": "Affection for You",
     "name": "Tatsumi Kazehaya",
+    "skills": {
+      "center": {
+        "name": "Peace to you"
+      },
+      "live": {
+        "name": "The Ideal's End"
+      },
+      "support": {
+        "name": "Seasoned Grace"
+      }
+    },
     "quote": {
       "n": "I'll go through this trial!",
       "e": "Let me do my best!"
+    }
+  },
+  {
+    "compliant": "TRUE",
+    "id": 4269,
+    "title": "Passion for You",
+    "name": "Hiiro Amagi"
+  },
+  {
+    "compliant": "TRUE",
+    "id": 4270,
+    "title": "Reverence for You",
+    "name": "Souma Kanzaki",
+    "quote": {
+      "n": "En garde!",
+      "e": "Please look this way!"
+    }
+  },
+  {
+    "compliant": "TRUE",
+    "id": 4271,
+    "title": "A Vote for You",
+    "name": "Madara Mikejima",
+    "quote": {
+      "n": "Prepared to be dazzled!",
+      "e": "It's festival time!"
+    }
+  },
+  {
+    "compliant": "TRUE",
+    "id": 4272,
+    "title": "Love Collector",
+    "name": "Arashi Narukami"
+  },
+  {
+    "compliant": "TRUE",
+    "id": 4273,
+    "title": "Sincere Love",
+    "name": "Tsukasa Suou",
+    "quote": {
+      "n": "Challenge accepted!",
+      "e": "I pledge on my honor as a knight...!"
+    }
+  },
+  {
+    "compliant": "TRUE",
+    "id": 4274,
+    "title": "Sweet Love",
+    "name": "Ritsu Sakuma",
+    "quote": {
+      "n": "Alright, let's go.",
+      "e": "That's quite exciting, isn't it?"
+    }
+  },
+  {
+    "compliant": "TRUE",
+    "id": 4275,
+    "title": "Uninhibited Love",
+    "name": "Leo Tsukinaga",
+    "quote": {
+      "n": "Enjoy the music!",
+      "e": "Wahaha! This is getting fun~♪"
+    }
+  },
+  {
+    "compliant": "TRUE",
+    "id": 4276,
+    "title": "Unchanging Love",
+    "name": "Izumi Sena",
+    "quote": {
+      "n": "Hey, pay attention to this!",
+      "e": "It's a good chance to show yourself, right?"
     }
   },
   {
